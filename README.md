@@ -560,15 +560,7 @@ Open **http://127.0.0.1:5000** in your browser.
 
 ## 👨‍💻 Team
 
-| Name | USN |
-|---|---|
-| Siddaram | 3PD25CS227 |
-| Tarun | 3PD25CS211 |
-| Veeresh | 3PD25CS219 |
-| Sampat | 3PD25CS164 |
 
-**Under the guidance of:** Dr. Anuradha T  
-**Department of Computer Science and Engineering, PDA College of Engineering, HKE Society**
 
 ---
 
