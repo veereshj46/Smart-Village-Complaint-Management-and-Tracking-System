@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Village</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&display=swap">
+<link rel="stylesheet" href="static/css/style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head><body data-page="staffComplaint" data-roles="staff">
+<main>
+<h1 data-i18n="dashboard"></h1>
+<div id="msg" aria-live="polite"></div>
+<div id="app"></div><form id="uform" class="panel" enctype="multipart/form-data"><h2 data-i18n="addUpdate"></h2>
+<label for="remarks" data-i18n="remarks"></label><textarea id="remarks" name="remarks" required></textarea>
+<label for="image" data-i18n="photo"></label><input id="image" name="image" type="file" accept="image/jpeg,image/png">
+<label><input type="checkbox" name="recommend_resolution" value="true" style="width:auto"> <span data-i18n="recommend"></span></label>
+<p><button class="btn" type="submit" data-i18n="save"></button></p></form>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="static/js/config.js"></script>
+<script src="static/js/i18n.js"></script>
+<script src="static/js/api.js"></script>
+<script src="static/js/gps.js"></script>
+<script src="static/js/map.js"></script>
+<script src="static/js/auth.js"></script>
+<script src="static/js/complaints.js"></script>
+<script src="static/js/staff.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Village</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&display=swap">
+<link rel="stylesheet" href="static/css/style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head><body data-page="adminComplaint" data-roles="admin">
+<main>
+<h1 data-i18n="dashboard"></h1>
+<div id="msg" aria-live="polite"></div>
+<div id="app"></div><div class="grid"><form id="sform" class="panel"><h2 data-i18n="updateStatus"></h2><label for="status" data-i18n="status"></label><select id="status" name="status"></select>
+<label for="remarks1" data-i18n="remarks"></label><textarea id="remarks1" name="remarks"></textarea><p><button class="btn" type="submit" data-i18n="save"></button></p></form>
+<form id="aform" class="panel"><h2 data-i18n="assignTo"></h2><label for="staff_id" data-i18n="assignTo"></label><input id="staff_id" name="staff_id" required>
+<label for="authority">Responsible authority</label><input id="authority" name="authority">
+<label for="remarks2" data-i18n="remarks"></label><textarea id="remarks2" name="remarks"></textarea><p><button class="btn" type="submit" data-i18n="save"></button></p></form></div>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="static/js/config.js"></script>
+<script src="static/js/i18n.js"></script>
+<script src="static/js/api.js"></script>
+<script src="static/js/gps.js"></script>
+<script src="static/js/map.js"></script>
+<script src="static/js/auth.js"></script>
+<script src="static/js/complaints.js"></script>
+<script src="static/js/admin.js"></script>
+</body></html>

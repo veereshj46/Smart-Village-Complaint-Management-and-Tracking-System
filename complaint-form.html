@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Village</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&display=swap">
+<link rel="stylesheet" href="static/css/style.css">
+</head><body data-page="form" data-roles="villager">
+<main>
+<h1 data-i18n="submitComplaint"></h1>
+<div id="msg" aria-live="polite"></div>
+<form id="form" class="panel" enctype="multipart/form-data">
+<label for="category_id" data-i18n="category"></label><select id="category_id" name="category_id" required></select>
+<label for="description" data-i18n="description"></label><textarea id="description" name="description" required></textarea>
+<label for="image" data-i18n="photo"></label><input id="image" name="image" type="file" accept="image/jpeg,image/png">
+<label for="location_text" data-i18n="locationText"></label><input id="location_text" name="location_text" type="text">
+<p><button class="btn alt" type="button" id="gps" data-i18n="getLocation"></button></p><div id="gpsmsg" aria-live="polite"></div>
+<input type="hidden" name="latitude"><input type="hidden" name="longitude">
+<p><button class="btn" type="submit" data-i18n="submit"></button></p></form><div id="done" aria-live="polite"></div>
+</main>
+
+<script src="static/js/config.js"></script>
+<script src="static/js/i18n.js"></script>
+<script src="static/js/api.js"></script>
+<script src="static/js/gps.js"></script>
+<script src="static/js/auth.js"></script>
+<script src="static/js/complaints.js"></script>
+</body></html>
